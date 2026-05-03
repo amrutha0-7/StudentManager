@@ -1,0 +1,118 @@
+/* 🔹 Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* 🔹 Body styling */
+body {
+  background: linear-gradient(135deg, #e0f2fe, #f8fafc);
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+/* 🔹 Form container */
+form {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  width: 420px;
+  box-shadow: 0 10px 25px rgba(212, 110, 110, 0.1);
+}
+
+/* 🔹 Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+input:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+}
+
+/* 🔹 Buttons (general) */
+button {
+  padding: 8px 14px;
+  margin: 6px 5px 10px 0;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+/* 🔹 Submit button */
+button[type="submit"] {
+  background-color: #2563eb;
+  color: white;
+}
+
+button[type="submit"]:hover {
+  background-color: #1e40af;
+}
+
+/* 🔹 Show all button */
+button[type="button"] {
+  background-color: #10b981;
+  color: white;
+}
+
+button[type="button"]:hover {
+  background-color: #047857;
+}
+
+/* 🔹 List item (student card) */
+li {
+  list-style: none;
+  background: #f9fafb;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 15px;
+  border: 1px solid #e5e7eb;
+}
+
+/* 🔹 Student details */
+ul {
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 3px;
+}
+
+/* 🔹 Update button (first button after li) */
+li + button {
+  background-color: #f59e0b;
+  color: white;
+}
+
+li + button:hover {
+  background-color: #b45309;
+}
+
+/* 🔹 Delete button (second button after li) */
+li + button + button {
+  background-color: #ef4444;
+  color: white;
+}
+
+li + button + button:hover {
+  background-color: #991b1b;
+}
